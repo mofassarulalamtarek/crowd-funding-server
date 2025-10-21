@@ -1,0 +1,202 @@
+[
+  {
+    "title": "Save the Children",
+    "image": "https://media.gettyimages.com/photos/save-the-children-picture-id123456789",
+    "description": "Help provide education and food for underprivileged children around the world.",
+    "goal": 10000,
+    "raised": 7200,
+    "deadline": "2025-12-15",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Clean Water Initiative",
+    "image": "https://media.gettyimages.com/photos/clean-water-charity-picture-id987654321",
+    "description": "Bring clean and safe drinking water to rural communities across the globe.",
+    "goal": 8000,
+    "raised": 5600,
+    "deadline": "2025-11-30",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Tree Plantation Drive",
+    "image": "https://media.gettyimages.com/photos/tree-plantation-drive-picture-id112233445",
+    "description": "Join us in planting 50,000 trees to combat deforestation and climate change.",
+    "goal": 5000,
+    "raised": 4300,
+    "deadline": "2026-01-10",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Support Local Farmers",
+    "image": "https://media.gettyimages.com/photos/support-local-farmers-picture-id998877665",
+    "description": "Empower small-scale farmers with tools, seeds, and training for sustainable farming.",
+    "goal": 12000,
+    "raised": 9500,
+    "deadline": "2025-12-25",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Women Empowerment Fund",
+    "image": "https://media.gettyimages.com/photos/women-empowerment-picture-id556677889",
+    "description": "Support women entrepreneurs with microloans to start and grow their businesses.",
+    "goal": 15000,
+    "raised": 11000,
+    "deadline": "2025-11-22",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Education for All",
+    "image": "https://media.gettyimages.com/photos/education-for-all-picture-id223344556",
+    "description": "Help us provide free educational resources and scholarships to underprivileged students.",
+    "goal": 20000,
+    "raised": 14000,
+    "deadline": "2026-02-10",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Disaster Relief Fund",
+    "image": "https://media.gettyimages.com/photos/disaster-relief-fund-picture-id667788990",
+    "description": "Provide emergency aid, food, and shelter for families affected by natural disasters.",
+    "goal": 25000,
+    "raised": 17000,
+    "deadline": "2025-12-05",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Animal Shelter Support",
+    "image": "https://media.gettyimages.com/photos/animal-shelter-support-picture-id334455667",
+    "description": "Help us build safe shelters and provide medical care for abandoned and stray animals.",
+    "goal": 7000,
+    "raised": 4200,
+    "deadline": "2025-11-28",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Youth Skill Development",
+    "image": "https://media.gettyimages.com/photos/youth-skill-development-picture-id889900112",
+    "description": "Train young adults with modern skills like coding, design, and digital marketing.",
+    "goal": 9000,
+    "raised": 6700,
+    "deadline": "2026-01-05",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Healthcare Access Project",
+    "image": "https://media.gettyimages.com/photos/healthcare-access-project-picture-id445566778",
+    "description": "Provide medical supplies, mobile clinics, and vaccinations to rural communities.",
+    "goal": 18000,
+    "raised": 12000,
+    "deadline": "2026-03-01",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Elderly Care & Wellness",
+    "image": "https://media.gettyimages.com/photos/elderly-care-wellness-picture-id556644332",
+    "description": "Support programs that provide companionship, health checks and activities for seniors.",
+    "goal": 6000,
+    "raised": 4500,
+    "deadline": "2025-10-10",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Art & Culture Revival",
+    "image": "https://media.gettyimages.com/photos/art-culture-revival-picture-id776655443",
+    "description": "Revive traditional arts and support local artisans through workshops and exhibitions.",
+    "goal": 8000,
+    "raised": 3000,
+    "deadline": "2025-08-15",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Urban Green Spaces",
+    "image": "https://media.gettyimages.com/photos/urban-green-spaces-picture-id998833221",
+    "description": "Transform unused urban lots into community gardens and green parks.",
+    "goal": 11000,
+    "raised": 9000,
+    "deadline": "2025-09-30",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Digital Literacy for Seniors",
+    "image": "https://media.gettyimages.com/photos/digital-literacy-seniors-picture-id665544221",
+    "description": "Equip older adults with devices and training to join the digital world confidently.",
+    "goal": 4000,
+    "raised": 2500,
+    "deadline": "2026-04-20",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Refugee Integration Support",
+    "image": "https://media.gettyimages.com/photos/refugee-integration-support-picture-id221133445",
+    "description": "Assist refugees with housing, language training, job placements and community support.",
+    "goal": 14000,
+    "raised": 10000,
+    "deadline": "2025-11-11",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Clean Oceans Campaign",
+    "image": "https://media.gettyimages.com/photos/clean-oceans-campaign-picture-id334411223",
+    "description": "Remove plastic waste and restore marine habitats in coastal regions.",
+    "goal": 13000,
+    "raised": 7600,
+    "deadline": "2026-05-14",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Solar Power for Schools",
+    "image": "https://media.gettyimages.com/photos/solar-power-for-schools-picture-id443322110",
+    "description": "Install solar panels in under-resourced schools to provide clean energy and reduce costs.",
+    "goal": 9000,
+    "raised": 5500,
+    "deadline": "2025-12-01",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Mental Health Awareness Initiative",
+    "image": "https://media.gettyimages.com/photos/mental-health-awareness-picture-id112244556",
+    "description": "Promote mental health education, counselling and community support groups.",
+    "goal": 10000,
+    "raised": 6800,
+    "deadline": "2025-07-20",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Wildlife Conservation Fund",
+    "image": "https://media.gettyimages.com/photos/wildlife-conservation-fund-picture-id554433221",
+    "description": "Protect endangered species and preserve habitats through community-led conservation.",
+    "goal": 15000,
+    "raised": 11400,
+    "deadline": "2026-06-30",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  },
+  {
+    "title": "Local Library Expansion",
+    "image": "https://media.gettyimages.com/photos/local-library-expansion-picture-id223311445",
+    "description": "Expand local libraries and provide books, digital access and learning spaces in underserved areas.",
+    "goal": 5000,
+    "raised": 3800,
+    "deadline": "2025-10-05",
+    "username": "mehedi",
+    "email": "mehedi@gmail.com"
+  }
+]
